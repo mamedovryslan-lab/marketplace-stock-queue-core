@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.xlsx
+*.zip
+*.tar*
+coverage/
+.DS_Store

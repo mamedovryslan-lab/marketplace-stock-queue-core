@@ -1,0 +1,16 @@
+{
+  "name": "marketplace-stock-queue-core",
+  "version": "0.1.0",
+  "description": "Dependency-free serial stock update queue with compare-and-set and read-back verification",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  },
+  "license": "MIT"
+}
